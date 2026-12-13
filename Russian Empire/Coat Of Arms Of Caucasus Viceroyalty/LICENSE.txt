@@ -1,0 +1,57 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+=====================================================
+
+The creator hereby dedicates this work to the public domain under CC0 1.0 Universal 
+by waiving all copyright and related rights that the creator holds in this work 
+worldwide, to the fullest extent permitted by applicable law.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission. But it is appreciated, professional,
+and more educational if you give attribution. :)
+
+WORK DEDICATED TO PUBLIC DOMAIN:
+---------------------------------
+File:    Coat Of Arms of Caucasus Viceroyalty.png 
+
+DESCRIPTION OF WORK:
+---------------------
+Original File:
+File:Caucasian COA(Russian Empire).jpg
+https://commons.wikimedia.org/wiki/File:Caucasian_COA(Russian_Empire).jpg
+
+The Wikimedia Commons file page identifies the original historical image
+as public domain. The original artwork is attributed on that page to B.
+V. Köhne (Б.В. Кёне), 1857. Consult the Commons page for the precise
+public-domain tags and source details.
+
+2.  AI-assisted enhancement
+
+This version was created by using Google Nano Banana 3 to upscale and
+AI-enhance the public-domain source image. The enhancement may include
+AI-generated reconstruction of visual details. It is not an unchanged
+copy of the original low-resolution file.
+
+Suggested description: “AI-enhanced/upscaled version of the
+public-domain historical Coat of Arms of the Caucasus Viceroyalty.
+Source: Wikimedia Commons, File:Caucasian COA(Russian Empire).jpg.
+Enhancement made with Google Nano Banana 3.”
+
+EDUCATIONAL PURPOSE DISCLAIMER:
+--------------------------------
+This work is created and shared for historical, educational, and
+documentary purposes only.
+ 
+The creator of this file:
+  - Does NOT endorse any political ideology represented by this flag
+  - Created this file purely for historical documentation and education
+ 
+The creator is NOT responsible for any misuse of this file by others.
+
+NOTES:
+------
+This work is based entirely on Public Domain and openly licensed source
+materials. The creator waives all copyright and related rights to this
+work under CC0 1.0.
+
+For more information, see:
+https://creativecommons.org/publicdomain/zero/1.0/
