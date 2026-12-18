@@ -1,0 +1,87 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+=====================================================
+
+The creator hereby dedicates this work to the public domain under CC0 1.0 Universal
+by waiving all copyright and related rights that the creator holds in this work
+worldwide, to the fullest extent permitted by applicable law.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission. But it is appreciated, professional,
+and more educational if you give attribution. :)
+
+WORK DEDICATED TO PUBLIC DOMAIN:
+---------------------------------
+File:    Coat Of Arms of Congress Poland (Zero-Gradient).png
+
+DESCRIPTION OF WORK:
+--------------------
+Original File:
+File:COA Królestwo Polskie.png
+https://commons.wikimedia.org/wiki/File:COA_Kr%C3%B3lestwo_Polskie.png
+
+The original image is available on Wikimedia Commons and is identified there
+as public domain. It depicts the crowned Polish White Eagle on a red shield,
+associated with the Kingdom of Poland (Królestwo Polskie) during the period
+of Russian imperial rule.
+
+The historical period 1815–1915 describes the Kingdom's association with the
+Russian Empire; it should not be taken as proof that this exact image or
+depiction was continuously used as an official emblem throughout every year
+of that period. Consult the Wikimedia Commons file page for the source's
+specific licensing information and historical description.
+
+AI-ASSISTED EDITING:
+--------------------
+This version was created by editing and enhancing the public-domain source
+image using Google Gemini (Nano Banana 3).
+
+The editing instructions included making the eagle light grey, removing the
+dark shading beneath the coat of arms, refining the shield's outline with a
+black border, and improving the overall clarity and presentation. The result
+may contain AI-generated reconstruction of visual details and is not an
+unchanged copy of the original source image.
+
+ZERO-GRADIENT FLAT-COLOUR CONVERSION:
+-------------------------------------
+A zero-gradient, flat-colour appearance was produced using an AI prompt.
+The prompt-directed changes include replacing textured or gradient shading
+with uniform flat colours while retaining the overall heraldic composition:
+the crowned Polish White Eagle, red shield, and principal colour details.
+
+Suggested description:
+“AI-created zero-gradient, flat-colour version of the historical Coat of Arms
+of the Kingdom of Poland (Królestwo Polskie), based on the public-domain
+Wikimedia Commons file File:COA Królestwo Polskie.png. The image was edited
+and enhanced using Google Gemini (Nano Banana 3), with the zero-gradient,
+flat-colour treatment produced using an AI prompt.”
+
+EDUCATIONAL PURPOSE DISCLAIMER:
+--------------------------------
+This work is shared for historical, educational, artistic, and documentary
+purposes.
+
+The creator:
+  - Does not intend this work to represent an official government publication
+    or endorsement.
+  - Does not endorse any political ideology or contemporary political position
+    by reproducing this historical emblem.
+  - Shares the image to document and illustrate historical heraldry.
+
+This statement describes the creator's intent; it does not determine the
+legal status of any third-party rights or restrict uses permitted by law.
+
+NOTES:
+------
+The CC0 dedication applies only to copyright and related rights, if any, that
+the creator holds in original contributions to this AI-assisted version. It
+does not claim ownership of the historical coat of arms, the underlying
+public-domain source, or rights belonging to any third party.
+
+The public-domain status of the underlying historical artwork does not
+necessarily determine the copyright status of AI-generated material. The
+copyright treatment of AI-generated material may vary by jurisdiction. Where
+AI-generated material is not eligible for copyright protection, the CC0
+dedication has no additional copyright to waive in that material.
+
+For more information about CC0 1.0 Universal, see:
+https://creativecommons.org/publicdomain/zero/1.0/
