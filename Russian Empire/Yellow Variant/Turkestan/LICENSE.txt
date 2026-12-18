@@ -1,57 +1,64 @@
-LICENSE Russian Turkestan 2 (reconstructed flag) Copyright (c) 2026 anthemthings
+LICENSE  
+Russian Turkestan 2 (reconstructed flag)  
+Copyright in original contributions (c) 2026 anthemthings
 
-1.  Licence for the flag composition
 
-To the extent that I hold copyright in the original flag composition
-(including the arrangement of the Russian imperial tricolour and the
-placement of the coat of arms), I license that contribution under the
-Creative Commons Attribution-ShareAlike 4.0 International licence (CC
-BY-SA 4.0).
 
-You may share and adapt my contribution, including for commercial
-purposes, provided that you: - give appropriate credit; - provide a link
-to the CC BY-SA 4.0 licence; - indicate whether you made changes; and -
-distribute adaptations of my contribution under CC BY-SA 4.0 or a
-compatible licence.
+1. Licence for the flag composition
+-----------------------------------
+To the extent that I hold copyright in the original, copyrightable elements of this flag composition (including 
+the arrangement of the Russian imperial tricolour and the placement of the Turkestan coat of arms), I license 
+my contribution under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).
 
-Licence text: https://creativecommons.org/licenses/by-sa/4.0/
+You may share and adapt this contribution, including for commercial purposes, provided that you:
+- give appropriate credit;
+- provide a link to the CC BY-SA 4.0 licence;
+- indicate whether changes were made; and
+- distribute adaptations under CC BY-SA 4.0 or a compatible licence.
 
-2.  Third-party coat of arms
+Licence text:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+
+
+2. Third-party coat of arms
+---------------------------
+The original coat-of-arms artwork was created by Лобачев Владимир (Lobachev Vladimir) and is licensed under 
+the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).
 
 The Turkestan coat of arms used in this flag is reproduced from:
+Лобачев Владимир (Lobachev Vladimir), "Coat of arms of Turkestan of the Russian Empire.svg"
 
-Vladimir Lobachev, “Coat of arms of Turkestan of the Russian Empire.svg”
 Wikimedia Commons:
 https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Turkestan_of_the_Russian_Empire.svg
 
-The Wikimedia Commons file page identifies the artwork as licensed under
-CC BY-SA 4.0 and also displays a Russian public-domain-exemption notice
-(PD-RU-exempt) concerning state symbols. The coat of arms has not been
-intentionally altered in this flag.
+The original coat-of-arms artwork remains the work of its original creator. I do not claim ownership of that 
+artwork. My contribution is limited to the flag composition and arrangement of its elements.
 
-The coat of arms remains subject to its own licence and legal status.
-This LICENSE file does not replace, cancel, or make any broader claim
-about those terms. The Russian-law public-domain notice is
-jurisdiction-specific and should not be assumed to establish
-public-domain status in every country.
+Since this flag composition incorporates the third-party coat of arms, its distribution and adaptation must 
+comply with the applicable CC BY-SA 4.0 ShareAlike requirements.
 
-3.  Scope and historical status
 
-This is an independently composed, proposed/reconstructed flag design.
-This file does not claim that the design was an officially adopted or
-historically documented flag of Russian Turkestan.
 
-The CC BY-SA 4.0 grant above applies only to the original contribution
-identified in section 1 and only to rights the licensor is legally
-entitled to license. Third-party material retains its own applicable
-terms.
+3. Scope and historical status
+------------------------------
+This is an independently composed, proposed/reconstructed flag design. This file does not claim that the design 
+was an officially adopted or historically documented flag of Russian Turkestan. This reconstruction is a 
+contemporary design based on historical symbols and does not constitute evidence of historical adoption or official use.
 
-4.  Attribution when redistributing
 
+
+4. Attribution when redistributing
+----------------------------------
 Suggested attribution:
 
-“Russian Turkestan 2 (reconstructed flag), flag composition by anthemthings, 2026. 
-Coat of arms by Vladimir Lobachev, via Wikimedia Commons. Flag composition 
-licensed under CC BY-SA 4.0. 
-Coat-of-arms source:
-https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Turkestan_of_the_Russian_Empire.svg ”
+"Russian Turkestan 2 (reconstructed flag), flag composition by anthemthings, 2026. Coat of arms by Лобачев Владимир 
+(Lobachev Vladimir), via Wikimedia Commons. The composition is licensed under CC BY-SA 4.0.
+
+Original coat-of-arms source:
+https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Turkestan_of_the_Russian_Empire.svg
+
+Licence:
+https://creativecommons.org/licenses/by-sa/4.0/"
+
+Changes: The original coat of arms has been incorporated into a newly composed flag design.
