@@ -1,0 +1,64 @@
+LICENSE  
+Baltic Governorate (reconstructed flag)  
+Copyright in original contributions (c) 2026 anthemthings
+
+
+
+1. Licence for the flag composition
+-----------------------------------
+To the extent that I hold copyright in the original, copyrightable elements of this flag composition (including 
+the arrangement of the Russian imperial tricolour and the placement of the Turkestan coat of arms), I license 
+my contribution under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).
+
+You may share and adapt this contribution, including for commercial purposes, provided that you:
+- give appropriate credit;
+- provide a link to the CC BY-SA 4.0 licence;
+- indicate whether changes were made; and
+- distribute adaptations under CC BY-SA 4.0 or a compatible licence.
+
+Licence text:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+
+
+2. Third-party coat of arms
+---------------------------
+The original coat-of-arms artwork was created by Лобачев Владимир (Lobachev Vladimir) and is licensed under 
+the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).
+
+The Baltic Governorate coat of arms used in this flag is reproduced from:
+Лобачев Владимир (Lobachev Vladimir), "Герб Области прибалтийские 1882.svg"
+
+Wikimedia Commons:
+https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D1%80%D0%B1_%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8_%D0%BF%D1%80%D0%B8%D0%B1%D0%B0%D0%BB%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_1882.svg
+
+The original coat-of-arms artwork remains the work of its original creator. I do not claim ownership of that 
+artwork. My contribution is limited to the flag composition and arrangement of its elements.
+
+Since this flag composition incorporates the third-party coat of arms, its distribution and adaptation must 
+comply with the applicable CC BY-SA 4.0 ShareAlike requirements.
+
+
+
+3. Scope and historical status
+------------------------------
+This is an independently composed, proposed/reconstructed flag design. This file does not claim that the design 
+was an officially adopted or historically documented flag of Baltic Governorate. This reconstruction is a 
+contemporary design based on historical symbols and does not constitute evidence of historical adoption or official use.
+
+
+
+4. Attribution when redistributing
+----------------------------------
+Suggested attribution:
+
+"Baltic Governorate (reconstructed flag), flag composition by anthemthings, 2026. Coat of arms by Лобачев Владимир 
+(Lobachev Vladimir), via Wikimedia Commons. The composition is licensed under CC BY-SA 4.0.
+
+Original coat-of-arms source:
+https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D1%80%D0%B1_%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8_%D0%BF%D1%80%D0%B8%D0%B1%D0%B0%D0%BB%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_1882.svg
+
+Licence:
+https://creativecommons.org/licenses/by-sa/4.0/"
+
+Changes: The original coat of arms has been incorporated into a newly composed flag design.
